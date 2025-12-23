@@ -1,5 +1,5 @@
 # Racc Debug
-A header only C++ debugging library.
+A header only C++ debugging library with a focus on cross-platform compatibility.
 
 ## Requirements
 - C++23
